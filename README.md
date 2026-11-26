@@ -1,0 +1,5 @@
+- *Region:* ap-southeast-2
+- *VPC A:* 10.10.0.0/16 (ewb-ec2-a-public, Public IP: 13.236.191.177, Private IP: 10.10.1.6)
+- *VPC B:* 10.20.0.0/16 (ewb-ec2-b-private, Private IP: 10.20.1.127)
+- *Peering ID:* pcx-0fcf210e5d2239c85
+- *Verification:* ping -c 4 10.20.1.127 -> 4 packets transmitted, 4 received, 0% packet loss
